@@ -35,10 +35,10 @@ $('#consultForm').addEventListener('submit',e=>{e.preventDefault();const data=Ob
 const products=[
  {id:'guide',name:'Consulta General',type:'Digital guide',description:'Orientación esencial para su caso.',price:24.99,icon:'📘'},
  {id:'contracts',name:'Business Contract Checklist',type:'Practical checklist',description:'A review checklist for common commercial agreement sections.',price:19.99,icon:'📋'},
- {id:'family',name:'Family Law Resource Pack',type:'Digital resource',description:'An introductory guide to documents and questions for a family-law meeting.',price:29.99,icon:'⚖'},
- {id:'labor',name:'Employment Essentials',type:'Digital guide',description:'A practical overview of workplace documents and common topics.',price:17.99,icon:'📚'},
+ {id:'family',name:'Derecho de Familia',type:'Digital resource',description:'An introductory guide to documents and questions for a family-law meeting.',price:29.99,icon:'⚖'},
+ {id:'labor',name:'Derecho Laboral',type:'Digital guide',description:'A practical overview of workplace documents and common topics.',price:17.99,icon:'📚'},
  {id:'privacy',name:'Privacy Compliance Workbook',type:'Workbook',description:'A starter workbook for mapping personal-data handling practices.',price:34.99,icon:'🔐'},
- {id:'consult',name:'Consultation Preparation Kit',type:'Template pack',description:'Organize key dates, documents, and questions before a legal meeting.',price:12.99,icon:'🗂'}
+ {id:'consult',name:'Derecho Penal',type:'Template pack',description:'Organize key dates, documents, and questions before a legal meeting.',price:12.99,icon:'🗂'}
 ];
 let cart=JSON.parse(localStorage.getItem('lexnova_cart')||'[]');
 function saveCart(){localStorage.setItem('lexnova_cart',JSON.stringify(cart));renderCart()}
