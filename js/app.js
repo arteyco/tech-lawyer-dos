@@ -6,7 +6,7 @@ $('#year').textContent = new Date().getFullYear();
 const lawyers = {
   carlos:{name:'Carlos Castaneda',role:'Dirección Jurídica · Derecho corporativo y de negocios',bio:'Carlos Asesora en temas empresariales y de inversiones riesgosas.'},
   ana:{name:'Ana Rodríguez',role:'Consjera · Derecho de Familia',bio:'Ana trabaja todo lo relacionado con conflictos de familia.'},
-  javier:{name:'Anderson Rincón',role:'Dirección Cortes Judiciales ·Derecho Constitucional',bio:'Anderson ayuda a los clientes en temas que han alcanzado segundas instancias.'}
+  javier:{name:'Anderson Mauricio Rincón Castañeda',role:'Dirección Cortes Judiciales ·Derecho Constitucional',bio:'Anderson ayuda a los clientes en temas que han alcanzado segundas instancias.'}
 };
 const dialog = $('#detailDialog');
 $$('.profile-btn').forEach(btn=>btn.addEventListener('click',()=>{const l=lawyers[btn.dataset.lawyer];$('#dialogContent').innerHTML=`<p class="eyebrow">RC&A PROFESIONAL</p><h2>${l.name}</h2><b>${l.role}</b><p>${l.bio}</p><p><strong>Note:</strong> This is a fictional demo profile. Replace it with verified credentials before publishing.</p><a class="btn navy" href="#consult" onclick="document.querySelector('#detailDialog').close()">Request a consultation ↗</a>`;dialog.showModal()}));
