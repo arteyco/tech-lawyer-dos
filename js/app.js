@@ -33,7 +33,7 @@ $$('.topic-chips button').forEach(b=>b.addEventListener('click',()=>{ $('#lawSea
 $('#consultForm').addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));const requests=JSON.parse(localStorage.getItem('lexnova_consultations')||'[]');requests.push({...data,createdAt:new Date().toISOString()});localStorage.setItem('lexnova_consultations',JSON.stringify(requests));$('#consultFeedback').textContent='Your demo request has been saved in this browser. Connect a secure CRM or backend to receive real enquiries.';e.target.reset();toast('Consultation request saved locally.')});
 
 const products=[
- {id:'guide',name:'Consulta General',type:'Consulta en linea',description:'Orientación inicial esencial para su caso.',price:24.99,icon:'📘'},
+ {id:'guide',name:'Consulta General',type:'Consulta en linea',description:'Orientación inicial esencial para su caso particular.',price:24.99,icon:'📘'},
  {id:'contracts',name:'Derecho contractual',type:'Revision de cláusulas',description:'Contratos de obras y servicios.',price:19.99,icon:'📋'},
  {id:'family',name:'Derecho de Familia',type:'Pleitos familiares',description:'Divorcios, paternidad, custodias.',price:29.99,icon:'⚖'},
  {id:'labor',name:'Derecho Laboral',type:'Empleo',description:'Mintrabajo, salarios y garantías compensatorias.',price:17.99,icon:'📚'},
